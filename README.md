@@ -4,7 +4,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-classifier-189FDD)
 
-**▶ Try it now, no install:** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MrRajput007/Air-cargo-supplyML/blob/main/aircargoMl.ipynb)
+**▶ Try it now, no install:** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Alpha-analyst/Air-cargo-supplyML/blob/main/aircargoMl.ipynb)
 
 This project compares five machine-learning models on **20,000 air-cargo shipments**. Each model predicts a shipment's **mode of transport** from its cost, weight, volume, transit time, customs time, weather and handling needs.
 
@@ -46,7 +46,7 @@ The model leaves out identifiers (Shipment ID, origin and destination airport, c
 The quickest way is the **Open in Colab** button above: the notebook loads the dataset straight from GitHub. To run it on your own machine:
 
 ```bash
-git clone https://github.com/MrRajput007/Air-cargo-supplyML.git
+git clone https://github.com/Alpha-analyst/Air-cargo-supplyML.git
 cd Air-cargo-supplyML
 pip install -r requirements.txt
 jupyter notebook aircargoMl.ipynb
@@ -61,6 +61,6 @@ jupyter notebook aircargoMl.ipynb
 
 ## Author
 
-<a href="https://github.com/MrRajput007"><img src="https://raw.githubusercontent.com/MrRajput007/MrRajput007/main/assets/avatar.png" width="60" align="left" style="margin-right:12px;border-radius:50%" alt="Subhadip Pal"></a>
+<a href="https://github.com/Alpha-analyst"><img src="https://raw.githubusercontent.com/Alpha-analyst/Alpha-analyst/main/assets/avatar.png" width="60" align="left" style="margin-right:12px;border-radius:50%" alt="Subhadip Pal"></a>
 
-**Subhadip Pal**, MBA (Business Analytics & Finance) · [GitHub](https://github.com/MrRajput007)
+**Subhadip Pal**, MBA (Business Analytics & Finance) · [GitHub](https://github.com/Alpha-analyst)
