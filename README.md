@@ -1,0 +1,60 @@
+# Air Cargo Supply-Chain ML
+
+![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-classifier-189FDD)
+
+This project compares five machine-learning models on **20,000 air-cargo shipments**. Each model predicts a shipment's **mode of transport** from its cost, weight, volume, transit time, customs time, weather and handling needs.
+
+## Dataset
+
+`air cargo supplychain.csv` has 20,000 rows and 15 columns:
+
+| Type | Columns |
+|---|---|
+| Shipment | Weight (kg), Volume (m³), Freight Cost (USD) |
+| Timing | Transit Time (hours), Customs Clearance Time (hours), Day of Week |
+| Conditions | Weather, Temperature-Sensitive, Perishable Goods |
+| Outcome | Delay Status |
+| **Target** | **Mode of Transport** |
+
+The model leaves out identifiers (Shipment ID, origin and destination airport, carrier).
+
+## Method
+
+1. Clean the data and label-encode the categorical columns
+2. Split 80/20 into training and test sets, then standardise features
+3. Train Logistic Regression, a Decision Tree, a Random Forest, XGBoost, and Multiple Linear Regression as a baseline
+4. Compare accuracy on the test set
+
+## Results
+
+| Model | Test accuracy |
+|---|---|
+| **Logistic Regression** | **69.6%** |
+| Random Forest | 69.4% |
+| XGBoost | 68.6% |
+| Multiple Linear Regression (rounded) | 67.1% |
+| Decision Tree | 51.6% |
+
+**Takeaway:** the simple linear model does as well as the tree ensembles. That suggests the signal in these features is mostly linear, and that better feature engineering (cost per kg, route distance) would help more than a heavier model.
+
+## Run it
+
+```bash
+git clone https://github.com/MrRajput007/Air-cargo-supplyML.git
+cd Air-cargo-supplyML
+pip install -r requirements.txt
+jupyter notebook aircargoMl.ipynb
+```
+
+## Next steps
+
+- [ ] Engineer features such as cost per kg, density, and route
+- [ ] Tune hyperparameters with cross-validation
+- [ ] Add a second model that predicts **Delay Status**
+- [ ] Report a confusion matrix and F1 score, not only accuracy
+
+## Author
+
+**Subhadip Pal**, MBA (Business Analytics & Finance) · [GitHub](https://github.com/MrRajput007)
