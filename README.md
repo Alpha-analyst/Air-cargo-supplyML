@@ -1,5 +1,7 @@
 # Air Cargo Supply-Chain ML
 
+> This project is **Episode 2: Five models, one cargo hold** of [Alpha Analyst](https://alpha-analyst.github.io/#ep-air-cargo-ml), my portfolio told as a manga.
+
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-classifier-189FDD)
